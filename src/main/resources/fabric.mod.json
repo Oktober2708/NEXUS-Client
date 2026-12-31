@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "nexus",
+  "version": "${version}",
+  "name": "NEXUS Client",
+  "description": "A red and black visual client interface for Minecraft 26.2.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "gg.nexus.client.NexusClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
